@@ -1,0 +1,6 @@
+Esse texto é para o treinamento de Cursor com Python da Santander Open Academy. O Python irá contar quantas palavras há aqui e exibir a quantidade na tela. Ele também irá imprimir as 10 palavras mais comuns neste texto.
+Essa jornada de treinamento está sendo fantástica e empolgante. 
+O Python é realmente muito poderoso e o cursor te ajuda muito na produtividade. Usar a IA ao nosso favor é uma ideia inteligente.
+Vamos lá.
+
+Python Python Python Python Python Python Python Python Python Python Python Python Python Python Python Python Python Python Python Python Python Python Python Python Python Python Python Python Python Python 

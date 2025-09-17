@@ -1,0 +1,24 @@
+# Ambiente virtual
+venv/
+
+# Cache do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs e temporários
+*.log
+*.tmp
+~$*
+
+# Ferramentas/IDE
+.vscode/
+.idea/
+
+# Distribuição/Build (não usados aqui, por precaução)
+build/
+dist/
+*.egg-info/
+
+
